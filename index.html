@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tra phòng học</title>
+</head>
+<body>
+  <header>
+    <h1>Tra phòng học của lớp CNTT2</h1>
+    <p>Gõ mã phòng in trên thời khóa biểu để kiểm tra lịch sử dụng trong tuần.</p>
+  </header>
+
+  <main>
+    <form action="/tra-phong" method="get">
+      <div>
+        <label for="phòng">Mã phòng</label>
+        <input
+          type="text"
+          id="phòng"
+          name="phong"
+          placeholder="ví dụ B2-105"
+          required
+        >
+      
+      <button type="submit">Tra</button>
+      </div>
+    </form>
+
+    <p><small>Định dạng chuẩn: Tên tòa + dấu gạch ngang + số phòng (ví dụ B2-105).</small></p>
+  </main>
+</body>
+</html>
